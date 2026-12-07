@@ -45,6 +45,6 @@ git add -A && git commit -m "chore: publish <ветка> <sha>" && git push orig
 Pages обновляется через 1–2 минуты после пуша.
 
 <!-- unspot-publication:start -->
-Источник: `unspot-x/user-app-flutter`, ветка `claude/project-thread-7hu4fa`, SHA `a478de33e5e1e8463417357c857245ff2ea24786`.
-Собрано: 2026-12-04.
+Источник: `unspot-x/user-app-flutter`, ветка `HEAD`, SHA `ea52e7425c7f4fcf4ebb30a513c0c66232e87e07`.
+Собрано: 2026-12-07.
 <!-- unspot-publication:end -->
