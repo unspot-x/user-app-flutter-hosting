@@ -35,7 +35,7 @@ fi
 
 # Replace everything except git data, the docs and this script.
 find "$HOSTING" -mindepth 1 -maxdepth 1 \
-  ! -name .git ! -name README.md ! -name tools ! -name .nojekyll \
+  ! -name .git ! -name README.md ! -name tools ! -name .nojekyll ! -name 'pr-*' \
   -exec rm -rf {} +
 cp -R "$SRC/build/web/." "$HOSTING/"
 # Debug symbols are not needed to run the app (about 1 MB each).

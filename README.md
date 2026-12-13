@@ -44,6 +44,20 @@ git add -A && git commit -m "chore: publish <ветка> <sha>" && git push orig
 
 Pages обновляется через 1–2 минуты после пуша.
 
+## Превью pull request'ов
+
+Перед слиянием PR его сборку можно выложить в папку `pr-<номер>/`:
+https://unspot-x.github.io/user-app-flutter-hosting/pr-<номер>/ . Корневая сборка (main) при этом
+не меняется. Конфигурация стенда берётся из корневой.
+
+```bash
+git -C ../user-app-flutter fetch origin pull/<номер>/head && git -C ../user-app-flutter checkout --detach FETCH_HEAD
+tools/publish-pr.sh <номер> ../user-app-flutter
+git add -A pr-<номер> && git commit -m "chore: preview PR #<номер> <sha>" && git push origin main
+```
+
+`tools/prune-prs.sh` удаляет папки закрытых и слитых PR. `tools/publish.sh` папки `pr-*` не трогает.
+
 <!-- unspot-publication:start -->
 Источник: `unspot-x/user-app-flutter`, ветка `main`, SHA `6dbbfab2207990d6478a4fc51e36dee6eb61323d`.
 Собрано: 2026-12-13.
