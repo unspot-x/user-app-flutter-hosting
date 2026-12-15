@@ -181540,7 +181540,7 @@ for(r=k.aVp(i),q=r.length,p=t.rc,o=t.Jt,n=t.im,m=0;m<r.length;r.length===q||(0,A
 if(n.a(A.P(a).c.h(0,A.bU(o)))==null)A.ie(B.bC)
 s.push(A.ck(!1,new A.aF(A.aKV().eU(A.bF(1970,1,1,0,l,0,0)),j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j),j,j,!0,j,j,j,new A.bE5(k,i,l),j,new A.c7(j,j,new A.ap(B.N,p),j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,B.fR,j,j,j,j,j,j)))}g.push(new A.cn(h,j,j,A.adU(B.Z,new A.aH(j,240,A.dW(A.ah(s,B.H,j,B.i,B.k,0),j,B.I,B.b4H,j,j,j,B.U),j),0.49),j))}h=A.eM(B.dh,B.bY,j,!1)
 s=k.a.d||k.w?new A.bE6(k):j
-h=A.ej(A.D($.o().q("web.MEETING_ROOMS.RESET_TIME",B.h),j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j),B.b5A,s,h)
+h=A.ej(A.D($.o().q("web.DESKS.RESET_TIME",B.h),j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j),B.b5A,s,h)
 s=A.eM(B.dg,B.bY,j,!1)
 s=A.dZ(A.D($.o().q("web.DESKS.APPLY",B.h),j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j),B.b4A,new A.bE7(k),s)
 g.push(A.bc(A.b([A.bt(h,1),A.bt(s,1)],f),B.t,j,B.i,B.k,12,j))
