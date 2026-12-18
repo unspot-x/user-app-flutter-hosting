@@ -1,0 +1,6 @@
+{
+  "env": "preview",
+  "authOrigin": "https://auth.unspot.ru",
+  "apiOriginTemplate": "https://{company}.unspot.ru",
+  "mercureHubUrl": ""
+}
