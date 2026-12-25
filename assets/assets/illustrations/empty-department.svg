@@ -1,0 +1,22 @@
+<svg width="222" height="158" viewBox="0 0 222 158" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <ellipse cx="112.472" cy="68.3808" rx="105.998" ry="67.7968" fill="#C8D1E1"/>
+    <ellipse cx="111" cy="74.4211" rx="37.9834" ry="29.969" fill="#E9F0FD"/>
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M135.092 97.5914C143.573 92.0951 148.983 83.7566 148.983 74.4211C148.983 57.8697 131.978 44.4521 111 44.4521C96.9117 44.4521 84.6148 50.5039 78.0574 59.4924C84.6131 55.2439 93.0038 52.6936 102.149 52.6936C123.127 52.6936 140.133 66.1112 140.133 82.6626C140.133 88.0983 138.299 93.196 135.092 97.5914Z" fill="white"/>
+    <path d="M222 99.146V105.889H0V99.146C0 82.1807 49.6964 68.4277 111 68.4277C172.304 68.4277 222 82.1807 222 99.146Z" fill="white"/>
+    <ellipse cx="111" cy="105.14" rx="111" ry="30.7182" fill="#C8D1E1"/>
+    <ellipse cx="111" cy="106.781" rx="52.9899" ry="14.7322" fill="#E9F0FD"/>
+    <ellipse cx="111" cy="107.348" rx="46.2965" ry="13.0324" fill="white"/>
+    <path d="M64.2691 107.265H156.862L202.601 157.598H19.646L64.2691 107.265Z" fill="url(#paint0_linear_36311_3957)"/>
+    <ellipse cx="75.1765" cy="27.5029" rx="0.981464" ry="0.997012" fill="#E9F0FD"/>
+    <ellipse cx="165.471" cy="52.4286" rx="0.981468" ry="0.997011" fill="#E9F0FD"/>
+    <ellipse cx="196.878" cy="45.4492" rx="0.981461" ry="0.997013" fill="#E9F0FD"/>
+    <ellipse cx="52.6028" cy="56.4169" rx="0.981464" ry="0.997011" fill="#E9F0FD"/>
+    <ellipse cx="127.194" cy="27.5029" rx="0.981468" ry="0.997012" fill="#DEE8FF"/>
+    <ellipse cx="25.1218" cy="56.4169" rx="0.981465" ry="0.997011" fill="#DEE8FF"/>
+    <defs>
+        <linearGradient id="paint0_linear_36311_3957" x1="111.123" y1="107.265" x2="111.054" y2="157.598" gradientUnits="userSpaceOnUse">
+            <stop stop-color="white"/>
+            <stop offset="1" stop-color="white" stop-opacity="0"/>
+        </linearGradient>
+    </defs>
+</svg>
