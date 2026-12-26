@@ -14,7 +14,7 @@
     This is a placeholder for base href that will be replaced by the value of
     the `--base-href` argument provided to `flutter build`.
   -->
-  <base href="/user-app-flutter-hosting/pr-1282/">
+  <base href="/user-app-flutter-hosting/pr-1426/">
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
@@ -40,6 +40,21 @@
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <!-- The page before the app starts, in the chosen theme (StorageKeys.theme). -->
+  <style>
+    html.night { background: #282a32; color-scheme: dark; }
+  </style>
+  <script>
+    (function () {
+      var stored = null;
+      try { stored = JSON.parse(localStorage.getItem('unspot.user.theme')); } catch (e) { stored = 'light'; }
+      var device = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches;
+      if (stored === 'dark' || ((stored === null || stored === 'system') && device)) {
+        document.documentElement.classList.add('night');
+      }
+    })();
+  </script>
 
   <title>unspot_user</title>
   <link rel="manifest" href="manifest.json">
