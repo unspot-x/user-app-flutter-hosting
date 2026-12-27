@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>UnSpot</title>
+  <!--
+    GitHub Pages answers every unknown address with this page. The app keeps
+    routes in the path (D-FL-60 in user-app-flutter), so a cold open or a
+    reload of /schedule/my-bookings lands here. The page passes the route to
+    the build it belongs to, the root one or pr-<N>, as `#/<route>`: the app
+    opens it and shows the address without the hash.
+  -->
+  <script>
+    (function () {
+      var match = location.pathname.match(/^(\/user-app-flutter-hosting\/(?:pr-\d+\/)?)(?!pr-\d+\/?$)(.+)$/);
+      // No route means that the build itself is absent: do not loop.
+      if (match) location.replace(match[1] + '#/' + match[2] + location.search);
+    })();
+  </script>
+</head>
+<body>Страница не найдена.</body>
+</html>
