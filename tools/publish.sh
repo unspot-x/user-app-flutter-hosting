@@ -33,9 +33,9 @@ fi
 (cd "$SRC" && flutter pub get >/dev/null && flutter build web --release \
   --base-href "$BASE_HREF" --dart-define=ENV=preview)
 
-# Replace everything except git data, the docs and this script.
+# Replace everything except git data, the docs, this script and 404.html.
 find "$HOSTING" -mindepth 1 -maxdepth 1 \
-  ! -name .git ! -name README.md ! -name tools ! -name .nojekyll ! -name 'pr-*' \
+  ! -name .git ! -name README.md ! -name tools ! -name .nojekyll ! -name 404.html ! -name 'pr-*' \
   -exec rm -rf {} +
 cp -R "$SRC/build/web/." "$HOSTING/"
 # Debug symbols are not needed to run the app (about 1 MB each).
