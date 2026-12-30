@@ -61,6 +61,6 @@ git add -A pr-<номер> && git commit -m "chore: preview PR #<номер> <sh
 `tools/prune-prs.sh` удаляет папки закрытых и слитых PR. `tools/publish.sh` папки `pr-*` не трогает.
 
 <!-- unspot-publication:start -->
-Источник: `unspot-x/user-app-flutter`, ветка `main`, SHA `bddd678f6b0708c364abee1d1a1ac52a44112b4d`.
+Источник: `unspot-x/user-app-flutter`, ветка `main`, SHA `ff3b98f40b2bb5e5b48117fb93cd9893b807d26c`.
 Собрано: 2026-12-30.
 <!-- unspot-publication:end -->
